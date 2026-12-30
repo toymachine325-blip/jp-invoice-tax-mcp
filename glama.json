@@ -1,0 +1,27 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "jp-invoice-tax-mcp",
+  "title": "Japan Invoice & Withholding Tax Oracle MCP",
+  "description": "Deterministic Japan Qualified Invoice (T-Number Mod-9 check digit, 8%/10% single-rounding tax, 2026 transitional deduction) & Freelancer Withholding Tax (所得税法204条) Oracle with x402 v2 (Base Mainnet USDC).",
+  "type": "mcp_server",
+  "status": "production",
+  "maintainers": [
+    "toymachine325-blip"
+  ],
+  "transport": [
+    "http"
+  ],
+  "homepage": "https://jp-invoice-tax-mcp.souon-lab.workers.dev",
+  "repository": "https://github.com/toymachine325-blip/jp-invoice-tax-mcp",
+  "keywords": [
+    "mcp",
+    "a2a",
+    "x402",
+    "japan",
+    "invoice",
+    "qualified-invoice",
+    "withholding-tax",
+    "accounting",
+    "streamable-http"
+  ]
+}

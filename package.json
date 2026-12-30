@@ -1,0 +1,23 @@
+{
+  "name": "jp-invoice-tax-mcp",
+  "version": "1.0.0",
+  "description": "Japan Qualified Invoice (T-Number Mod-9, 8%/10% tax, 2026 transitional deduction) & Freelancer Withholding Tax Oracle MCP Server with x402 v2 & API-Key Hybrid Billing for Cloudflare Workers",
+  "type": "module",
+  "main": "src/worker.js",
+  "scripts": {
+    "test": "node tests/test_invoice_mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "a2a",
+    "x402",
+    "japan",
+    "invoice",
+    "qualified-invoice",
+    "tax",
+    "withholding-tax",
+    "cloudflare-workers"
+  ],
+  "author": "創音知能 (Souon Chinou)",
+  "license": "MIT"
+}

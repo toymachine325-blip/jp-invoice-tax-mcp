@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.toymachine325-blip/jp-invoice-tax-mcp",
+  "title": "Japan Invoice & Withholding Tax Oracle MCP",
+  "description": "Japan Qualified Invoice (T-Number Mod-9, 8%/10% tax) & Freelancer Withholding Tax Oracle (x402).",
+  "version": "1.0.0",
+  "homepage": "https://jp-invoice-tax-mcp.souon-lab.workers.dev",
+  "repository": {
+    "url": "https://github.com/toymachine325-blip/jp-invoice-tax-mcp.git",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jp-invoice-tax-mcp.souon-lab.workers.dev/mcp"
+    }
+  ]
+}
